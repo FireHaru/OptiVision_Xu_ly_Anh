@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Kaggle credentials: never commit these
+**/kaggle.json
+.kaggle/
+
+# Keep data instructions, not the downloaded dataset or archive
+/data/*
+!/data/README.md
+
+# Generated masks can be rebuilt from the original masks
+/outputs/instance_masks/
+/outputs/preprocess_experiments/
