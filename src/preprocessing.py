@@ -13,7 +13,7 @@ def preprocess(
     border_fraction=0.05,
     clahe=True,
     clip_limit=2.0,
-    tile_grid_size=(8, 8),
+    tile_grid_size=(16, 16),
     denoise="median",
     gaussian_ksize=3,
     gaussian_sigma=1.0,
